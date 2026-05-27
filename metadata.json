@@ -1,0 +1,6 @@
+{
+  "name": "F1 Material Commercial Map",
+  "description": "An interactive material engineering twin explorer bridging F1 innovations (custom 3D-printed seats, sustainable fuels, lightweight aerodynamics) with commercial markets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
